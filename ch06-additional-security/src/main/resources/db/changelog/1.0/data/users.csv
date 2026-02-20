@@ -1,2 +1,2 @@
-id,email,username,password
-11,kabbo25,kabbo24@gmail.com,kabbo1234
+id,username,email,user_password
+11,kabbo25,kabbo24@gmail.com,$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy

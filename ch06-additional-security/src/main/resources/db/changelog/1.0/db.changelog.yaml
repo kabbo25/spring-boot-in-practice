@@ -3,5 +3,8 @@ databaseChangeLog:
       file: schema/create-users-table.yaml
       relativeToChangelogFile: true
   - include:
+      file: schema/rename-password-column.yaml
+      relativeToChangelogFile: true
+  - include:
       file: data/load_data.yaml
       relativeToChangelogFile: true

@@ -15,4 +15,6 @@ public record UserDto(
 
         @NotEmpty(message = "Confirm your password")
         String confirmPassword
-) {}
+) {
+
+}

@@ -4,13 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <title>Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <h1>Dashboard</h1>
-    <p>Welcome, <span sec:authentication="name">User</span>!</p>
-    <p>Roles: <span sec:authentication="authorities">ROLE_USER</span></p>
-    <form th:action="@{/logout}" method="post">
-        <button type="submit">Logout</button>
-    </form>
+<body class="min-h-screen bg-gray-50 flex items-center justify-center">
+    <div class="bg-white rounded-2xl shadow-md p-8 w-full max-w-sm space-y-4">
+        <h1 class="text-2xl font-bold text-gray-800">Dashboard</h1>
+        <p class="text-gray-600">Welcome, <span class="font-semibold text-indigo-600" sec:authentication="name">User</span>!</p>
+        <div class="flex flex-wrap gap-2">
+            <span th:each="auth : ${#authentication.authorities}"
+                  th:text="${auth.authority}"
+                  class="text-xs bg-gray-100 text-gray-700 font-mono px-2 py-1 rounded">
+            </span>
+        </div>
+        <form th:action="@{/logout}" method="post">
+            <button type="submit"
+                    class="w-full py-2 px-4 bg-red-500 hover:bg-red-600 text-white font-medium rounded-lg transition-colors">
+                Logout
+            </button>
+        </form>
+    </div>
 </body>
 </html>

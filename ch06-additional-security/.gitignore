@@ -24,3 +24,5 @@ Thumbs.db
 *.war
 *.class
 *.log
+
+.env

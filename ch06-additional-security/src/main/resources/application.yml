@@ -17,6 +17,21 @@ spring:
   thymeleaf:
     cache: false
 
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${email:kabbo}
+    password: ${password:kabbo}
+
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+    protocol: smtp
+    test-connection: false
 server:
   port: 8086
 
